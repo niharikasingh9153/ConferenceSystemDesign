@@ -1,0 +1,16 @@
+[ {
+  "id" : 3,
+  "name" : "NIHARIKA",
+  "email" : "niharika@gmail.com",
+  "password" : "123456"
+}, {
+  "id" : 2,
+  "name" : "PRIYAL KEHARIA",
+  "email" : "priyal.keharia@somaiya.edu",
+  "password" : "Pk@240506"
+}, {
+  "id" : 1,
+  "name" : "Priyal Keharia",
+  "email" : "priyalkeharia@gmail.com",
+  "password" : "Pk@240506"
+} ]
